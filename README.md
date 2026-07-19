@@ -1,4 +1,4 @@
-# CodeAlpha_NetworkSniffer
+NetworkSniffer
 
 ## Smart Network Packet Analyzer
 
